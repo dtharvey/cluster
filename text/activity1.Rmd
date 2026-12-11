@@ -11,7 +11,7 @@ where $d(P,Q)$ is the distance between samples $P$ and $Q$, and $a_1$, $a_2$, $b
 
 **Exorcise 2**. The values in the similarity matrix show symmetry. Describe this symmetry and explain why it is present.
 
-**Exercise 3**. Explain why the equations for Euclidean and Manhattan distances make sense.
+**Exercise 3**. Explain why the equations for Euclidean and Manhattan distances make sense given the illustrations that show how distance is measured.
 
 **Exercise 4**. Identify the pair of samples that are closest to each other and show that the distance between them agrees with the values in the similarity matrix. Repeat for the pair of samples that are furthest apart.
 

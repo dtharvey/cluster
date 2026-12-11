@@ -11,4 +11,4 @@ The bottom of the dendrogram is defined by the individual samples---in this case
 
 **Exercise 2**. On the previous tab you discovered that how samples 1 and 5 cluster with the other four samples depends on the agglomeration method. Examine all permutations of agglomeration methods and distance methods and comment on how the structure of the dendrograms show the same trend.
 
-**Exercise 3**. Consider the effects of similarity, agglomeration, and linkage on the structure of the cluster diagram relative to samples 1 and 5. Which set of conditions do you think best represents the data in this data set?
+**Exercise 3**. Consider how the choice of similarity, agglomeration, and linkage affects the structure of the cluster diagram relative to samples 1 and 5. Which set of conditions do you think best represents the data in this data set?

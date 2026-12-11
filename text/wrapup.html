@@ -8,9 +8,9 @@ algorithms and that this learning module is limited to hierarchical
 cluster analysis in which the clustering appears in the form of a
 dendrogram. Other algorithms include K-means, in which clustering is
 based on the distance between samples and a set of randomly selected
-centroids, density-based clustering that is based on identifying areas
-with a high density of samples, and distribution-based clustering that
-is based on probabilities.</p>
+centroids, density-based clustering that identifies areas with a high
+density of samples, and distribution-based clustering that is based on
+probabilities.</p>
 </div>
 <div id="cluster-analysis-of-multidimensional-data-sets" class="section level4">
 <h4>Cluster Analysis of Multidimensional Data Sets</h4>
@@ -20,19 +20,22 @@ more samples is helpful in identifying meaningful clusters, of greater
 importance is the use of more variables, which allows for the discovery
 of additional factors that affect the similarity of samples to each
 other.</p>
-<p>The data on the right shows a cluster analysis for the visible
+<p>The data on the upper right shows a cluster analysis for the visible
 absorbance spectra of 24 samples measured at 16 wavelengths. The samples
 include stock solutions of three metal ions, <span class="math inline">\(\ce{Cu^{2+}}\)</span>, <span class="math inline">\(\ce{Co^{2+}}\)</span>, and <span class="math inline">\(\ce{Cr^{3+}}\)</span>, and binary and ternary
 mixtures of these stock solutions; the sample numbers appear as the
 dendrogram’s leaves. The visible spectra of the metals ions appear on
-the right.</p>
+the lower right.</p>
 <p>The structure of the dendrogram is consistent with what we know about
 these samples. The height of the final cluster, which includes all 24
 samples, is substantially removed from the three clusters that make up
-the next level of clusters. Within these three clusters are three
-samples—numbers 1, 2, and 3—that link to all, which suggests these
-samples are the stock solutions. Samples 1 is likely <span class="math inline">\(\ce{Cu^{2+}}\)</span> as its spectrum shows that
-it absorbs strongly at wavelengths quite different than that for <span class="math inline">\(\ce{Co^{2+}}\)</span> and <span class="math inline">\(\ce{Cr^{3+}}\)</span>.</p>
+the next level of clusters. Within each of the three clusters are three
+samples—numbers 1, 2, and 3—that link to all other sample in their
+cluster, which suggests these samples are the stock solutions. Samples 1
+is likely <span class="math inline">\(\ce{Cu^{2+}}\)</span> as its
+spectrum shows that it absorbs strongly at wavelengths quite different
+than that for <span class="math inline">\(\ce{Co^{2+}}\)</span> and
+<span class="math inline">\(\ce{Cr^{3+}}\)</span>.</p>
 </div>
 <div id="distance-calculations-when-using-more-than-two-variables" class="section level4">
 <h4>Distance Calculations When Using More Than Two Variables</h4>
@@ -48,7 +51,7 @@ a_1| + |b_2 - b_1| + |c2 - c_1| + |d_2 - d_1|}\]</span></p>
 <div id="using-r-for-a-cluster-analysis" class="section level4">
 <h4>Using R for a Cluster Analysis</h4>
 A hierarchical cluster analysis—the focus of this learning module—uses
-the <code>hclust</code> function from the stats package (and which is
+the <code>hclust</code> function from the stats package (which is
 available whenever you are running <code>R</code>). The general form of
 the function is
 <center>
@@ -71,18 +74,19 @@ additional function for creating dendrograms.</p>
 </div>
 <div id="additional-resources" class="section level4">
 <h4>Additional Resources</h4>
-<p>For another introduction to PCA see Chapter 11.2 and 11.5in <a href="https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Chemometrics_Using_R_(Harvey)">Chemometrics
+<p>For another introduction to cluster analysis see Chapter 11.2 and
+11.5in <a href="https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Chemometrics_Using_R_(Harvey)">Chemometrics
 Using R</a>, which is available through the <a href="https://libretexts.org/">LibreText Project</a>.</p>
-<p>Another useful resource is <em>Chemometrics: A Practical Guide</em>
-by Kenneth R. Beebe, Randy J. Pell and Mary Beth Seasholtz. Wiley, New
-York, 1998. ISBN 0-471-12451-6.</p>
+<p>Another useful resource is Chapter 4 in <em>Chemometrics: A Practical
+Guide</em> by Kenneth R. Beebe, Randy J. Pell and Mary Beth Seasholtz.
+Wiley, New York, 1998. ISBN 0-471-12451-6.</p>
 <p>B.G.M. Vandeginste, D.L.Massart, L.M.C. Buydens, S. DeJong, P.J.
 Lewi, J. Smeyers-Verbeke, <strong>Handbook of Chemometrics and
 Qualimetrics: Part B</strong>, Chapter 30, Elsevier, Amsterdam,
 1998.</p>
 <p>D.T. Larose and C.D. Larose <strong>Discovering Knowledge in Data: An
-Introduction to Data Mining</strong>, 2nd. Edition, Chapter 7, Wiley,
-Hoboken, NJ, 2014.</p>
+Introduction to Data Mining</strong>, 2nd. Edition, Chapter 7 and
+Chapter 10, Wiley, Hoboken, NJ, 2014.</p>
 <p>G. James, D. Witten, T. Hastie, and R. Tibshirani <strong>An
 Introduction to Statistical Learning: With Applications in R</strong>,
 Chapter 10.3, Springer, New York, 2013.</p>
